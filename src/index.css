@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card { @apply bg-white border border-slate-200 rounded-lg p-5; }
+  .field { @apply mt-1 block w-full border border-slate-300 rounded px-3 py-2 bg-white; }
+  .btn { @apply bg-teal-700 text-white rounded px-4 py-2 hover:bg-teal-800 disabled:opacity-50; }
+  .titre { @apply text-xl font-semibold mb-3 text-slate-800; }
+  .erreur { @apply text-red-700 text-sm; }
+}
